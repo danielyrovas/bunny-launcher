@@ -71,6 +71,13 @@
             android:summary="@string/pref_drawer_search_autofocus_summary"
             android:persistent="true"
             android:defaultValue="false" />
+
+        <SwitchPreferenceCompat
+            android:key="pref_drawer_fuzzy_search"
+            android:title="@string/pref_drawer_fuzzy_search_title"
+            android:summary="@string/pref_drawer_fuzzy_search_summary"
+            android:persistent="true"
+            android:defaultValue="true" />
     </PreferenceCategory>
 
 </androidx.preference.PreferenceScreen>
